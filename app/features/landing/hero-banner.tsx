@@ -72,7 +72,7 @@ export default function HeroBanner() {
             textUnderlineOffset="5px"
             textDecorationThickness="1px"
             p={0}>
-            <Link href="/work-with-me">Learn more about working with me</Link>
+            <Link href="/services">Learn more about working with me</Link>
           </Button>
         </Box>
       </Box>
@@ -154,7 +154,7 @@ export default function HeroBanner() {
                 p={0}
                 mt={2}
               >
-                <Link href="/work-with-me">
+                <Link href="/services">
                   Learn more about working with me
                 </Link>
               </Button>

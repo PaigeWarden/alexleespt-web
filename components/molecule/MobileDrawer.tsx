@@ -11,14 +11,14 @@ const MobileDrawer = () => {
       </Drawer.Trigger>
       <Portal>
         <Drawer.Positioner>
-          <Drawer.Content backgroundColor="gray.100">
+          <Drawer.Content backgroundColor="gray.900">
             <Drawer.Header
               backgroundColor="gray.900"
               color="gray.100"
-              borderBottom="5px solid"
+              borderBottom="6px solid"
               borderColor="brand.500"
               mb={4}
-              minH="60px"
+              minH="85px"
             />
             <Drawer.Body>
               <MenuLinks isMobile={true} />

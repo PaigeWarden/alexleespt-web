@@ -24,7 +24,7 @@ const MenuLinks = ({ isMobile = false }) => {
           key={item.name}
           href={item.href}
           fontWeight={isActive ? "700" : "400"}
-          color={ isMobile ? "gray.900" : "gray.100"}
+          color={ isMobile ? "gray.100" : "gray.100"}
           textDecoration={isActive ? "underline" : "none"}
           textDecorationColor={isActive ? "brand.500" : "transparent"}
           textUnderlineOffset="4px"
