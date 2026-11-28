@@ -45,7 +45,8 @@ export default function AboutPanel() {
             as="h2"
             color="brand.500"
             fontSize={{ base: "lg", md: "xl" }}
-            letterSpacing="0.08em"
+            fontWeight="bold"
+            letterSpacing="wider"
             mt={3}
           >
             ABOUT ALEX

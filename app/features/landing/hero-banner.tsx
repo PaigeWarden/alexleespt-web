@@ -24,7 +24,7 @@ export default function HeroBanner() {
         <Box backgroundColor="gray.900" px={6} py={8}>
           <Text
             color="secondary.500"
-            fontSize="xs"
+            fontSize="lg"
             letterSpacing="wider"
             mb={2}
           >
@@ -106,7 +106,7 @@ export default function HeroBanner() {
             py={8}
             px={6}
           >
-            <Text color="secondary.500" fontSize="xs" letterSpacing="wider" mb={3}>
+            <Text color="secondary.500" fontSize={{ base: "lg", md: "xl" }} letterSpacing="wider" mb={3}>
               TRAIN WITH ALEX
             </Text>
             <Text
