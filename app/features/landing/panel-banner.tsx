@@ -16,7 +16,7 @@ const panelData = [
     },
     {
         title: "ONLINE COACH",
-        description: "Flexible online programs with personalised plans, check-ins and accountability.",
+        description: "Flexible online programmes with personalised plans, check-ins and accountability.",
         link: {
             icon: {
                 url: "/onlineIcon.png",
@@ -40,7 +40,7 @@ const panelData = [
     },
     {
         title: "RIDER STRENGTH & CONDITIONING",
-        description: "Personalized training to help you reach your fitness and riding goals.",
+        description: "Personalised training to help you reach your fitness and riding goals.",
         link: {
             icon: {
                 url: "/riderIcon.png",
