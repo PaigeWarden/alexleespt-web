@@ -11,6 +11,8 @@ const serviceOptions = createListCollection({
     { label: "1 to 1 Personal Training", value: "1 to 1 Personal Training" },
     { label: "Online Coach", value: "Online Coach" },
     { label: "Group Training", value: "Group Training" },
+    { label: "Hybrid Coaching", value: "Hybrid Coaching" },
+    { label: "Rider Strength & Conditioning", value: "Rider Strength & Conditioning" },
   ],
 });
 

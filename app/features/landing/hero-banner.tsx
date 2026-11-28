@@ -60,7 +60,7 @@ export default function HeroBanner() {
             size="lg"
             _hover={{ backgroundColor: "brand.700" }}
           >
-            <Link href="/contact-me">CONTACT ME</Link>
+            <Link href="/contact">CONTACT ME</Link>
           </Button>
           <Button
             asChild
@@ -140,7 +140,7 @@ export default function HeroBanner() {
                 size="lg"
                 _hover={{ backgroundColor: "brand.700" }}
               >
-                <Link href="/contact-me">CONTACT ME</Link>
+                <Link href="/contact">CONTACT ME</Link>
               </Button>
               <Button
                 asChild

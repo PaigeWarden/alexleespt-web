@@ -19,7 +19,7 @@ export default function AboutMeGoalBanner() {
         justifyContent="center"
         textAlign="center"
         >
-        <Text width="70%" color="gray.100" fontSize={{ base: "2xl", md: "3xl", lg: "4xl" }} fontWeight="bold" textAlign="center">
+        <Text width="70%" color="gray.100" fontSize={{ base: "xl", md: "3xl", lg: "4xl" }} fontWeight="bold" textAlign="center">
 YOUR HEALTH IS THE BEST INVESTMENT YOU'LL EVER MAKE        </Text>
         </Box>
       </Box>

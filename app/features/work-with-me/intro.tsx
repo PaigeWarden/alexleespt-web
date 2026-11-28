@@ -22,6 +22,7 @@ const onlineIncludedItems = [
 
 const personalTrainingIncludedItems = [
   "1-1 Personal Training",
+  "Group Training",
   "Hybrid Coaching Programme",
 ];
 
