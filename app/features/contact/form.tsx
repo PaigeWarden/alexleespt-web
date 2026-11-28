@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, FormEvent, SubmitEvent } from "react";
+import { useState, SubmitEvent } from "react";
 import {
   Box,
   Button,
