@@ -72,12 +72,17 @@ export default function HeroBanner() {
             textUnderlineOffset="5px"
             textDecorationThickness="1px"
             p={0}>
-            <Link href="/work-with-me">Learn more about working with me</Link>
+            <Link href="/services">Learn more about working with me</Link>
           </Button>
         </Box>
       </Box>
 
-      <Box width="100%" backgroundColor="gray.900">
+      <Box
+        style={{
+          width: "100%",
+          backgroundColor: "var(--chakra-colors-gray-900)",
+        }}
+      >
         <Box
           display={{ base: "none", lg: "flex" }}
           backgroundImage={`linear-gradient(90deg, #0a0a0a 0%, rgba(10, 10, 10, 0.72) 18%, transparent 42%, transparent 72%, #0a0a0a 100%), url(${HeroImage.src})`}
@@ -149,7 +154,7 @@ export default function HeroBanner() {
                 p={0}
                 mt={2}
               >
-                <Link href="/work-with-me">
+                <Link href="/services">
                   Learn more about working with me
                 </Link>
               </Button>

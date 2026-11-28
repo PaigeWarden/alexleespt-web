@@ -11,7 +11,7 @@ const panelData = [
                 alt: "Personal Training Icon"
             },
             text: "LEARN MORE",
-            href: "/"
+            href: "/services"
         }
     },
     {
@@ -23,7 +23,7 @@ const panelData = [
                 alt: "Online Coaching Icon"
             },
             text: "LEARN MORE",
-            href: "/"
+            href: "/services"
         }
     },
     {
@@ -35,7 +35,7 @@ const panelData = [
                 alt: "Group Training Icon"
             },
             text: "LEARN MORE",
-            href: "/"
+            href: "/services"
         }
     },
     {
@@ -47,7 +47,7 @@ const panelData = [
                 alt: "Rider Strength & Conditioning Icon"
             },
             text: "LEARN MORE",
-            href: "/"
+            href: "/services"
         }
     }
 
@@ -60,12 +60,14 @@ export const PanelBanner = () => {
    borderBottom="5px solid"
    pb={6}
  >
-    <Heading as ="h2" size="3xl" color="gray.700" textAlign="center" pt={12}>
+    <Heading as ="h2" size="3xl" color="gray.700" textAlign="center" pt={12}
+        px={{ base: 6, md: 10, lg: 16 }}
+>
         COACHING THAT FITS YOUR GOALS
     </Heading>
     <Separator my={3} borderColor="brand.500" width="20%" size="lg" mx="auto" fontWeight="bold"/>
     <Container justifyContent="center" alignItems="center" display="flex">
-    <SimpleGrid columns={{base: 1, lg: 4}} gap={8}>
+    <SimpleGrid columns={{base: 1, md: 2, xl: 4}} gap={8} m={8}>
   {panelData.map((panel, index) => (
     <Panel key={index} title={panel.title} description={panel.description} link={panel.link} />
   ))}
