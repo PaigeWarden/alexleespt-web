@@ -8,26 +8,14 @@ import {
   Grid,
   Heading,
   Input,
-  Portal,
-  Select,
   Text,
   Textarea,
   chakra,
-  createListCollection,
 } from "@chakra-ui/react";
 import { LuArrowRight } from "react-icons/lu";
+import DropDown from "./drop-down";
 
-const serviceOptions = createListCollection({
-  items: [
-    {
-      label: "Not sure yet - let's discuss!",
-      value: "Not sure yet - let's discuss!",
-    },
-    { label: "1 to 1 Personal Training", value: "1 to 1 Personal Training" },
-    { label: "Online Coach", value: "Online Coach" },
-    { label: "Group Training", value: "Group Training" },
-  ],
-});
+
 
 // Shared look for every field
 const fieldStyles = {
@@ -224,40 +212,7 @@ export default function ContactForm() {
         </Field.Root>
       </Grid>
 
-      {/* Service */}
-      <Select.Root
-        collection={serviceOptions}
-        name="service"
-        defaultValue={["Not sure yet - let's discuss!"]}
-        required
-        size="lg"
-        width="100%"
-        textAlign="left"
-        mt={6}
-      >
-        <Select.HiddenSelect />
-        <Select.Label {...labelProps}>I’M INTERESTED IN...</Select.Label>
-        <Select.Control>
-          <Select.Trigger height="50px" {...fieldStyles}>
-            <Select.ValueText placeholder="Select a service" />
-          </Select.Trigger>
-          <Select.IndicatorGroup>
-            <Select.Indicator />
-          </Select.IndicatorGroup>
-        </Select.Control>
-        <Portal>
-          <Select.Positioner>
-            <Select.Content>
-              {serviceOptions.items.map((item) => (
-                <Select.Item item={item} key={item.value}>
-                  {item.label}
-                  <Select.ItemIndicator />
-                </Select.Item>
-              ))}
-            </Select.Content>
-          </Select.Positioner>
-        </Portal>
-      </Select.Root>
+      <DropDown />
 
       {/* Message */}
       <Field.Root mt={6}>

@@ -29,7 +29,7 @@ export default function WorkWithMeHero() {
           <Box>
     <Text
       color="brand.500"
-      fontSize="lg"
+      fontSize={{ base: "lg", md: "xl" }}
       fontWeight="bold"
       letterSpacing="wider"
       mb={5}
@@ -44,16 +44,15 @@ export default function WorkWithMeHero() {
       lineHeight="0.98"
       fontWeight="900"
       color="gray.800"
-      textTransform="uppercase"
     >
-      Find the coaching
+      FIND THE COACHING
       <br />
-      option that fits
+      OPTION THAT FITS
       <br />
       <Text as="span" color="brand.500">
-        your lifestyle
+        YOUR LIFESTYLE
         <br />
-        and goals.
+        AND GOALS.
       </Text>
     </Heading>
 

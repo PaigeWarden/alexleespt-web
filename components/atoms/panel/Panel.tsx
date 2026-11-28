@@ -123,6 +123,7 @@ export default function Panel({ title, description, link }: PanelProps) {
           alt={link.icon.alt}
           width={50}
           height={50}
+          style={{ height: "auto" }}
         />
       </Box>
 
